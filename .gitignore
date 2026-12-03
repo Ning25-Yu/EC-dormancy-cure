@@ -1,0 +1,5 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+results/log_*.txt

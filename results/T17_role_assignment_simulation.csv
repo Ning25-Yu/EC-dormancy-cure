@@ -1,0 +1,4 @@
+scenario,replicates,mean_events,reject_on_Lambda,reject_on_alpha,assigned_Lambda,assigned_alpha,assigned_none
+burden,40,145.25,1,0.925,0.95,0.05,0
+growth,40,119.525,0.425,0.625,0.1,0.55,0.35
+null,40,110.875,0.1,0.125,0.025,0.125,0.85
